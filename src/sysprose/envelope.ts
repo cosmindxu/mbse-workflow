@@ -63,6 +63,12 @@ const MEANINGS: Record<Contract, Record<number, string>> = {
     1: 'a configuration is invalid or violated, or a family is void',
     2: 'undecided, nothing to read, or usage error',
   },
+  icd: {
+    0: 'every connection and crossing flow read is carried',
+    1: 'a flow its ports cannot carry, or a crossing flow allocated to no connection',
+    2: 'usage error, a degraded model, or nothing to read',
+  },
+  'link-budget': { 0: 'every judged budget proved', 1: 'a budget refuted', 2: 'undecided, no budget, or usage error' },
   write: { 0: 'written', 2: 'usage or IO error, or a degraded model' },
   check: { 0: 'clean', 1: 'at least one file has findings', 2: 'usage or IO error' },
 };
