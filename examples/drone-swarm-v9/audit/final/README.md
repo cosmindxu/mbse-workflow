@@ -1,8 +1,8 @@
 # SurveillanceDroneSwarm — final audit
 
 Model: `/home/xcos/Work/mbse-workflow-public/examples/drone-swarm-v9/SurveillanceDroneSwarm.sysml` (3896 elements)
-Sysprose: ef2c997
-Run: autonomous mode, 21 model call(s), 10.82 USD, 5356 s of model time, over 32 legs
+Sysprose: f0c90c4
+Run: autonomous mode, 21 model call(s), 10.82 USD, 5356 s of model time, over 34 legs
 
 ## Checked by the shipped CLI, not by this workflow
 
@@ -300,4 +300,4 @@ One row per function definition. A definition is on board when every usage sits 
 | S43 | done | 0 | — |
 | S50 | done | 0 | auto |
 | S60 | done | 0 | — |
-| S70 | running | 0 | — |
+| S70 | done | 0 | auto |
