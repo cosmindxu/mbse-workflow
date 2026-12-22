@@ -71,14 +71,15 @@ placeholder there that names no client, so a site that does nothing has no
 **Drive ▾** button and fetches nothing from Google. It needs a `SYSPROSE_REF`
 at or after that commit.
 
-**Not configured yet.** `site/drive.json` does not exist until the Google
-Cloud project below has been created; until then the workflow keeps the
-build's placeholder (`if [ -f site/drive.json ]`), and Google Drive is off on
-the site. Every pin from `24773a5` (the feature's commit) on carries it, so
-committing `site/drive.json` is all that turns it on. `site/drive.json.example` shows the
-shape, with three ids that are each deliberately invalid — copied as it is, the
-app logs *drive.json is present but invalid* in the console and leaves the
-feature off.
+**Configured since 2026-12-22**, with the consent screen in *Testing*: only the
+test users listed in the Google console can sign in, and any other account
+meets Google's *Access blocked* page. `site/drive.json` holds the three ids;
+`site/drive.json.example` shows the shape, with three ids that are each
+deliberately invalid — copied as it is, the app logs *drive.json is present but
+invalid* in the console and leaves the feature off. To try Drive locally, serve
+the built app from a plain static server on `localhost:4173`: `npm run preview`
+sends cross-origin isolation headers, under which Google's sign-in window
+reports itself closed at once.
 
 **To turn it on**: do the console steps below, then
 
